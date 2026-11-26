@@ -2,10 +2,6 @@
   "policy_rate": {
     "us_fftr_upper": [
       {
-        "date": "2021-11-25",
-        "value": 0.25
-      },
-      {
         "date": "2021-11-26",
         "value": 0.25
       },
@@ -7304,6 +7300,10 @@
       {
         "date": "2026-11-24",
         "value": 4.0
+      },
+      {
+        "date": "2026-11-25",
+        "value": 4.0
       }
     ],
     "us_effr": [
@@ -12314,6 +12314,10 @@
       {
         "date": "2026-11-23",
         "value": 3.88
+      },
+      {
+        "date": "2026-11-24",
+        "value": 3.88
       }
     ]
   },
@@ -17306,6 +17310,10 @@
       {
         "date": "2026-11-23",
         "value": 4.63
+      },
+      {
+        "date": "2026-11-24",
+        "value": 4.63
       }
     ],
     "us_10y": [
@@ -22296,6 +22304,10 @@
       {
         "date": "2026-11-23",
         "value": 4.92
+      },
+      {
+        "date": "2026-11-24",
+        "value": 4.91
       }
     ]
   },
@@ -41478,6 +41490,38 @@
         "contribution": null
       },
       {
+        "indicator_id": "us_durable",
+        "label": "내구재 주문",
+        "release_ts": "2026-11-25T08:30:00-05:00",
+        "status": "pending",
+        "actual": null,
+        "consensus": 0.7,
+        "previous": 1.8,
+        "surprise": null,
+        "surprise_z": null,
+        "z_method": null,
+        "z_sample_n": null,
+        "hawkish_sign": 1,
+        "weight": 0.7,
+        "contribution": null
+      },
+      {
+        "indicator_id": "us_iclaims",
+        "label": "신규 실업수당청구",
+        "release_ts": "2026-11-25T08:30:00-05:00",
+        "status": "pending",
+        "actual": null,
+        "consensus": 201000.0,
+        "previous": 203000.0,
+        "surprise": null,
+        "surprise_z": null,
+        "z_method": null,
+        "z_sample_n": null,
+        "hawkish_sign": -1,
+        "weight": 0.6,
+        "contribution": null
+      },
+      {
         "indicator_id": "us_iclaims",
         "label": "신규 실업수당청구",
         "release_ts": "2026-11-25T08:30:00-05:00",
@@ -41512,7 +41556,7 @@
     "next_meeting": {
       "meeting_date": "2026-12-09",
       "has_sep": true,
-      "days_until": 14
+      "days_until": 13
     },
     "note": "market_baseline은 아직 무료 수집 소스가 없어 비어있음 - 값이 채워지면 자동으로 나 vs 시장 비교에 반영됨. 캘리브레이션 곡선은 표본이 30개(예측 6건) 미만이면 표시 안 함."
   }
