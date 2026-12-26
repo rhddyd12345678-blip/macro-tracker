@@ -2,10 +2,6 @@
   "policy_rate": {
     "us_fftr_upper": [
       {
-        "date": "2021-12-25",
-        "value": 0.25
-      },
-      {
         "date": "2021-12-26",
         "value": 0.25
       },
@@ -7303,6 +7299,10 @@
       },
       {
         "date": "2026-12-24",
+        "value": 4.25
+      },
+      {
+        "date": "2026-12-25",
         "value": 4.25
       }
     ],
@@ -41544,7 +41544,7 @@
     "next_meeting": {
       "meeting_date": "2027-01-27",
       "has_sep": false,
-      "days_until": 33
+      "days_until": 32
     },
     "note": "market_baseline은 아직 무료 수집 소스가 없어 비어있음 - 값이 채워지면 자동으로 나 vs 시장 비교에 반영됨. 캘리브레이션 곡선은 표본이 30개(예측 6건) 미만이면 표시 안 함."
   }
